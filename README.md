@@ -36,6 +36,7 @@ Our core values are curiosity and and learning by building.
 The only cookies we handle are at fika, though honestly we'd pick a _kanelbulle_ over any of them. 
 <!-- * **Portfolio:** [Your Portfolio Link](#) *(or remove this line until your site is live)* -->
 * **[Reflexicon](https://github.com/monikagacsi/reflexicon)** - Every coding course makes you check for palindromes, but nobody ever invites their neglected cousin, the semordnilap (a word that spells another word backwards). Reflexicon tells you whether your word is a palindrome, a semordnilap, or neither, and confirms the semordnilaps against a real dictionary. Built with **HTML, CSS, JavaScript**, and the **Free Dictionary API**.
+* * **[lock-in-time](https://github.com/monikagacsi/lock-in-time)** - Most Pomodoro timers count sessions, as if 25 minutes and 45 minutes were the same achievement. Lock-in-time is an Obsidian plugin that counts the minutes you actually focused, then shows them in a GitHub-style activity calendar and a weekly chart, right inside your notes. It also swaps its clock icon for a coffee mug when it's time for a break. Built with **TypeScript, CSS**, and the **Obsidian API**, and tested with **Vitest**.
 <!-- * **[App / System Repo 2]** — What you built and what problem it solves. -->
 
 
