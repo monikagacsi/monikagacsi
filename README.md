@@ -8,9 +8,9 @@
 I'm **Mónika Gácsi**, a QA Engineer and currently a **_Software Engineering student_** at the **_University of Gothenburg_**. 
 
 - 🔭 I’m currently working on a secret side project 🤫
-<!-- - 🌱 I’m currently learning -->
 - 💬 Ask me about test case design, release ownership and of course, _the raccoon_
 - ⚡ Fun fact: I was an archaeologist before QA, so I'm comfortable with old code, buried layers, and things that should have been documented better
+ <!-- - 🌱 I’m currently learning -->
 <!-- - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ... -->
 
