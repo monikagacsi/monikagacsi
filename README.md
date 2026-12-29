@@ -4,7 +4,7 @@
 </picture>
 
 # Hi there <picture><source media="(prefers-color-scheme: dark)" srcset="images/wave-dark.svg"><img src="images/wave-light.svg" width="190" alt="A wave with a seagull flying over it"></picture>
-I'm **Mónika Gácsi**, a QA Engineer 
+I'm Mónika Gácsi, a QA Engineer who likes finding out how things work, and even more how they break. 
 
 - 🔭 I’m currently working on a QA practice project with bugs you can switch on and off
 - 🌱 I’m currently learning Computer Networking 
@@ -26,7 +26,6 @@ Hands-on experience with SQL (PostgreSQL, MySQL), Postman (REST API testing), Cy
 </p>
 <!-- projects:qa:end -->
 
-Also: [API Testing Project](https://github.com/monikagacsi/api-testing) and [Playwright E2E Practice](https://github.com/monikagacsi/webdriveruni-playwright-practice)
 
 <!-- * **[Workflow or Tooling Repo]** — Brief description (e.g., CI/CD test execution or AI-assisted review experiment). -->
 ### 🛠️ Tech Stack
