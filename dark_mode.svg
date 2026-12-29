@@ -1,75 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1139" height="584" viewBox="0 0 1139 584" role="img" aria-label="ASCII GitHub profile card for monikagacsi">
-  <rect x="0.5" y="0.5" width="1138" height="583" rx="8" fill="#0d1117" stroke="#30363d"/>
-  <text x="28" y="34.6" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                                                         :.._.. :</text>
-  <text x="28" y="44.2" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                                               _--juxxxoxxxxxxxxxxxxxjj___:</text>
-  <text x="28" y="53.8" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                                            \goooo=)|xxxjjjjjjjjjjjjj!jjjjjjjjj__</text>
-  <text x="28" y="63.400000000000006" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                                         \uooxx\:::|jjjj:jj:::jj::::: ::jjjjjjjjjjj_.</text>
-  <text x="28" y="73" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                                      _axxxxj!  ::j!::::::::::j:: ::  ::jjj:j:j:j::jjj_</text>
-  <text x="28" y="82.6" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                                   __xxxxjj:: :::j:::::::::::::::  :  ::jjj:|::jj:::jjjj;.</text>
-  <text x="28" y="92.2" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                                 _xxjjjjj': ::::j`:::: :  ::::::       :jjj:jj:jj::::jjjjxc/</text>
-  <text x="28" y="101.8" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                               _jjjjjjj:      :j: : :: ::  :::::       :|jj|jj;jjj|;:jjjjjxx/.</text>
-  <text x="28" y="111.39999999999999" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                             \xx!jjj!::      ::: :  :  : :::::jj :    ::|jjjjxxjxjjjjjjxxxxxxx/</text>
-  <text x="28" y="121" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                            \o=_xj):        ::::   : : :: ::::jj::   :::jjjjjxxxxxxxxjxxxxxxxxxu/</text>
-  <text x="28" y="130.6" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                           \xjjjj`:         :j:  :    ::  ::::jj:::  ::::jjjjxxxxxxxxxxxxoxoooxxo/</text>
-  <text x="28" y="140.2" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                         \jjjjj::         ::jj:      :: : ::::jjj:::  :::jjjjxxxxxxxxxxxxoxooooooo|</text>
-  <text x="28" y="149.8" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                        \jxjj:::          ::jj:       ::: :::::j:::   ::::::|jxxxxxjxxxxxxxxxoooooo|</text>
-  <text x="28" y="159.4" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                       _xxxjj:           :::jj:       :::::::::j::: :  :::: 'jxjxxxjjjjjjxxxxxxoooo|</text>
-  <text x="28" y="169" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                       |xxj'              :jjj::      ::::::::::::: ::   :j: :jjjxjxjjjjjjjjjxxxoooo|</text>
-  <text x="28" y="178.6" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                      |xx)`               :jjj::        :::::::::::: : : ::j  :jjxxxxj:jjjjjjjxxxxoo|</text>
-  <text x="28" y="188.2" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                      xx:               ::jjjx::   :     :::: :::  : :::::::j::jjxxxj:::jj:::jxxxxxo|</text>
-  <text x="28" y="197.79999999999998" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                     |x!                :jjjxj:j   :    :::jjj:::j:::::j|jjxxxuxoxxxj;j:j:::jjxxxxoop</text>
-  <text x="28" y="207.4" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                     j\                :jjxxxxj:  :::  :::::j:jj|j)!jjjjjxxxxoo@@ooooxxjjjjjjjjjxxoo|</text>
-  <text x="28" y="217" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                    |`   .__.        ::jjxxxxcj:  :::::::::::_juu;!::jjjjjjjxoo@@@@ooooxxjjjjjjjxxoo|</text>
-  <text x="28" y="226.6" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                    |  _::!jjjj.   :::jjxxxxxjj| ::::::::::jjxxoo!(::::::jjjxoo@@@oooooooouujxxxxoo|</text>
-  <text x="28" y="236.2" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                    | i::::j:jjjjjjjjjjxxxxxxj| ::::::jjjjjxxxooou__:::j:jjjxoo@@oooooxxooo@xxxxoo\</text>
-  <text x="28" y="245.79999999999998" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                    |||::jjjjjjjjjjjjjxxxxxxj)  :::jjjjjjxxxxxooo@ooxjjjjjjjxxoo@@oooo@pjjxoooooo}</text>
-  <text x="28" y="255.39999999999998" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                    [:qj:jjj!':|jjjjxxxxxxxj! :::jjjjxxxxoooogooooooxxxxxxxxxxxo@@@@@@ouxxooooooo_</text>
-  <text x="28" y="265" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                    |j[jjxjj::::jxxxxxxxxx': ::::jjjjjxxxooo@o@@@@@oooxxxxxxxxxxo@@@o@@@@@@@oooooo:</text>
-  <text x="28" y="274.6" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                     x'ujxj:jjjjxxxxxxxx!::::::jjjjjjxxxxxooo@o@@o@ooxxxjjjxxxxooo@@@@@@@@oo@oooo|</text>
-  <text x="28" y="284.2" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                    j: |xxjjjjjxxxjjj::_jj__jjjjjjjjjxxxxxxooooo@o@oxvjjjjjjxxxxooo@@@@@@@@oooooo|</text>
-  <text x="28" y="293.8" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                   ||  |pjjxxxjjjjjxxxxxxxxxjjjjxxxxxxxxxxxxooooooov::jjjxxxxxxxxoo@@@@@@@@@o@oo|</text>
-  <text x="28" y="303.4" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                    |:  /xxxxxjjjjxxxxxxxxxxxjxjjjxxxxxjjxxxxoooooj:::jjjjjjjjjxxxoo@@@@@@@@ooow|</text>
-  <text x="28" y="313" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                    ;:   /xxxxjjjjjxxxxxxxxxxxxjjjjjjjjjjjxxxxoojjjjj:::j:!!::jjjxxoo@@o@@@@oxo|</text>
-  <text x="28" y="322.59999999999997" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                   |c: :  !xxxxxu:jjxxxxxxxxxjjjjjjjjjjjjjxxxxjjjjjjjjj::::::::jjxxoomxo@@@@ooo|</text>
-  <text x="28" y="332.2" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                    x| :  !sj)!:z:_jxxxxxxxxxjjjjjjjjjjjjjxxjjjjjjjjjjjjjjjjjuxooo@gjxxxo@@p{xxx/</text>
-  <text x="28" y="341.8" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                    /s.:    S:!'jjxpxxxxxxxxxjjjjjjjjjjjxxjjjjjjjjjjjjjjjjjuooo@@@@@yjxxo@@| '^--^`</text>
-  <text x="28" y="351.4" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                      x/.:: ::jjjjjq@oooxxxxxxjjjjjjjjjxxxj::::::j:jjjjjjjxo@@@@@@@@oxxoo@\</text>
-  <text x="28" y="361" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                       [ji    |jjjj|@@@oxxxxxjjjjjjjjjjxxxxj::_::::: ::::::jv/ooo@@@oooo@\</text>
-  <text x="28" y="370.59999999999997" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                      \xj: :  |jjjjj/oooxxxjjjjjjjjjjjjxxxxxxjjjjj.:::jj;__jjjoooooooo@@\</text>
-  <text x="28" y="380.2" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                     \jcj:     jjj!jj1oxxxjjjjjjjjjjjjjjxxxxxxxjjjjjjj:jjjxooo@@@@@@o@@\</text>
-  <text x="28" y="389.8" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                   _\ou::::     !jjjjjjjjjjjjjjjjjjjjjjjjjjxxxxxxjjjjjjjxxxooooo@@@@@@\</text>
-  <text x="28" y="399.4" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                  \goxx:  :     ::jjjjjjjjjjjjjjjjjjjjjjjjjxxxxxxxxxxxxxoooooo@@@@@@@\\</text>
-  <text x="28" y="409" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">                 \goxxx: :       ::jjjjjjjjjjjjjjjjjjjjjjjjjjjxxxooooooooo@@@@@@@@@@\\</text>
-  <text x="28" y="418.59999999999997" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">               |gooxxxj ::        :jjjjjjjj:j:jjjjjjjjjjjjjjjjjxxoooooooo@@@@@@@@@@\</text>
-  <text x="28" y="428.2" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">               |ooxxxj: ::        ::jjjjjjjjj:::::jjjjjjjjjjjjjjjxxoooooo@@@@@@@@@r</text>
-  <text x="28" y="437.8" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">              |oooxjjj  :::        ::jjjjjjjjj:j::::::j:jjjjjjjjjjjxxooooo@o@@@@\s;_</text>
-  <text x="28" y="447.4" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">              |ooxxjj:              :::j:jj:j:j:::::::::::::j::j::jjjxxoooooo@@\sjjxxu/.</text>
-  <text x="28" y="457" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">             \oooxxj::               :j:j:jjjj:j:::::::::::::::::::::jjxxooooo\jjjj|xxoou/</text>
-  <text x="28" y="466.59999999999997" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">           \\oooxxjj:!               ::::jjjjjjjjjjj:j:j::::::j:jjjjjjjxxxxxoy!jjjjjjxxooox/</text>
-  <text x="28" y="476.2" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">          \ooooxxjj:::                :::::jjjjjjjjjjjjjxxxxxxv+^'   :jjcjxoy::jjjjj:jxxooooo/.</text>
-  <text x="28" y="485.79999999999995" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">         jooooxxxj` :                    : :'''!:!!jj==+^^-'       .:::jjxxo| ::jjjx::jxooooooo/</text>
-  <text x="28" y="495.4" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">        \ooooojjj| :                                             _:`::jjjxxxj :'jjjx|::jxooooooo//</text>
-  <text x="28" y="505" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">       |oooooxjx:  :                                           jj' :::j:jjxj| : jjjxcj::jxoooooooo/</text>
-  <text x="28" y="514.5999999999999" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">      \oooooxjj: : :               : :                             :_j)jjxjj: :|jjjucjj:|xxooooooooox/.</text>
-  <text x="28" y="524.2" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">    \\ooooooxjj    :               !::j:                          ::jj:jjxjj:: j:jjxjj:jjjxooooooooooo|</text>
-  <text x="28" y="533.8" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">   \oooooooxcj:    :                :jjj|                        ::jjj:jjjj::.jjjxuyjjjjjjjxoooooooooo|</text>
-  <text x="28" y="543.4" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8"> \ooooooooxj:::    :                :jjjj                        ::j:: jj::::_jjxx\jjxjj:jjxxooooo@oo|</text>
-  <text x="28" y="553" fill="#c9d1d9" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="8">\oxxoxoooxjj:                        ':j:                       :::::j::j::_jxxxx}::jxxjjjjjjxxxxn$oo|</text>
-  <text x="554.4" y="107" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> monikagacsi@github </tspan><tspan fill="#3d444d">─────────────────────────────────────</tspan></text>
-  <text x="554.4" y="127" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">...................</tspan><tspan fill="#c9d1d9"> 5 years, 10 months, 27 days</tspan></text>
-  <text x="554.4" y="147" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#ffa657">. Location: </tspan><tspan fill="#484f58">....................................</tspan><tspan fill="#c9d1d9"> Göteborg</tspan></text>
-  <text x="554.4" y="167" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">.........</tspan><tspan fill="#c9d1d9"> Python 74%, TypeScript 22%, CSS 2%</tspan></text>
-  <text x="554.4" y="207" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Contact </tspan><tspan fill="#3d444d">────────────────────────────────────────────────</tspan></text>
-  <text x="554.4" y="227" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#ffa657">. Email: </tspan><tspan fill="#484f58">............................</tspan><tspan fill="#c9d1d9"> gacsi.mnk@gmail.com</tspan></text>
-  <text x="554.4" y="247" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#ffa657">. GitHub: </tspan><tspan fill="#484f58">........................</tspan><tspan fill="#c9d1d9"> github.com/monikagacsi</tspan></text>
-  <text x="554.4" y="287" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> GitHub Stats </tspan><tspan fill="#3d444d">───────────────────────────────────────────</tspan></text>
-  <text x="554.4" y="307" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#79c0ff"> 7</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Stars: </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#79c0ff"> 1</tspan></text>
-  <text x="554.4" y="327" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#ffa657">. Forks: </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#79c0ff"> 1</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">...........</tspan><tspan fill="#79c0ff"> 6</tspan></text>
-  <text x="554.4" y="347" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 40</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Contributed: </tspan><tspan fill="#484f58">.........</tspan><tspan fill="#79c0ff"> 1</tspan></text>
-  <text x="554.4" y="367" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#ffa657">. PRs: </tspan><tspan fill="#484f58">.................</tspan><tspan fill="#79c0ff"> 0</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Issues: </tspan><tspan fill="#484f58">..............</tspan><tspan fill="#79c0ff"> 0</tspan></text>
-  <text x="554.4" y="387" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#ffa657">. Top repo: </tspan><tspan fill="#484f58">............................</tspan><tspan fill="#c9d1d9"> reflexicon (1 ★)</tspan></text>
-  <text x="554.4" y="427" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Last 12 Months </tspan><tspan fill="#3d444d">─────────────────────────────────────────</tspan></text>
-  <text x="554.4" y="447" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#ffa657">. Contributions: </tspan><tspan fill="#484f58">.....</tspan><tspan fill="#79c0ff"> 204</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Reviews: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 2</tspan></text>
-  <text x="554.4" y="467" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#ffa657">. Private: </tspan><tspan fill="#484f58">..........................................</tspan><tspan fill="#79c0ff"> 158</tspan></text>
-  <text x="554.4" y="487" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', monospace" xml:space="preserve" font-size="16"><tspan fill="#39d353">           ▄▂▂▂ ▇ ▄▃▅▅▄▆▆▆▆▅▅▅▆▆▆▄▇ ▂    ▃▄  ▆█▅▅ ▂  ▄</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1139" height="574" viewBox="0 0 1139 574" role="img" aria-label="ASCII portrait of Mónika Gácsi with contact details and GitHub statistics">
+<rect x="0.5" y="0.5" width="1138" height="573" rx="7" fill="#0d1117" stroke="#30363d"/>
+<g font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">
+<g fill="#c9d1d9" font-size="8">
+<text x="28" y="34.6">                                                         :.._.. :</text>
+<text x="28" y="44.2">                                               _--juxxxoxxxxxxxxxxxxxjj___:</text>
+<text x="28" y="53.8">                                            \goooo=)|xxxjjjjjjjjjjjjj!jjjjjjjjj__</text>
+<text x="28" y="63.4">                                         \uooxx\:::|jjjj:jj:::jj::::: ::jjjjjjjjjjj_.</text>
+<text x="28" y="73.0">                                      _axxxxj!  ::j!::::::::::j:: ::  ::jjj:j:j:j::jjj_</text>
+<text x="28" y="82.6">                                   __xxxxjj:: :::j:::::::::::::::  :  ::jjj:|::jj:::jjjj;.</text>
+<text x="28" y="92.2">                                 _xxjjjjj&#x27;: ::::j`:::: :  ::::::       :jjj:jj:jj::::jjjjxc/</text>
+<text x="28" y="101.8">                               _jjjjjjj:      :j: : :: ::  :::::       :|jj|jj;jjj|;:jjjjjxx/.</text>
+<text x="28" y="111.4">                             \xx!jjj!::      ::: :  :  : :::::jj :    ::|jjjjxxjxjjjjjjxxxxxxx/</text>
+<text x="28" y="121.0">                            \o=_xj):        ::::   : : :: ::::jj::   :::jjjjjxxxxxxxxjxxxxxxxxxu/</text>
+<text x="28" y="130.6">                           \xjjjj`:         :j:  :    ::  ::::jj:::  ::::jjjjxxxxxxxxxxxxoxoooxxo/</text>
+<text x="28" y="140.2">                         \jjjjj::         ::jj:      :: : ::::jjj:::  :::jjjjxxxxxxxxxxxxoxooooooo|</text>
+<text x="28" y="149.8">                        \jxjj:::          ::jj:       ::: :::::j:::   ::::::|jxxxxxjxxxxxxxxxoooooo|</text>
+<text x="28" y="159.4">                       _xxxjj:           :::jj:       :::::::::j::: :  :::: &#x27;jxjxxxjjjjjjxxxxxxoooo|</text>
+<text x="28" y="169.0">                       |xxj&#x27;              :jjj::      ::::::::::::: ::   :j: :jjjxjxjjjjjjjjjxxxoooo|</text>
+<text x="28" y="178.6">                      |xx)`               :jjj::        :::::::::::: : : ::j  :jjxxxxj:jjjjjjjxxxxoo|</text>
+<text x="28" y="188.2">                      xx:               ::jjjx::   :     :::: :::  : :::::::j::jjxxxj:::jj:::jxxxxxo|</text>
+<text x="28" y="197.8">                     |x!                :jjjxj:j   :    :::jjj:::j:::::j|jjxxxuxoxxxj;j:j:::jjxxxxoop</text>
+<text x="28" y="207.4">                     j\                :jjxxxxj:  :::  :::::j:jj|j)!jjjjjxxxxoo@@ooooxxjjjjjjjjjxxoo|</text>
+<text x="28" y="217.0">                    |`   .__.        ::jjxxxxcj:  :::::::::::_juu;!::jjjjjjjxoo@@@@ooooxxjjjjjjjxxoo|</text>
+<text x="28" y="226.6">                    |  _::!jjjj.   :::jjxxxxxjj| ::::::::::jjxxoo!(::::::jjjxoo@@@oooooooouujxxxxoo|</text>
+<text x="28" y="236.2">                    | i::::j:jjjjjjjjjjxxxxxxj| ::::::jjjjjxxxooou__:::j:jjjxoo@@oooooxxooo@xxxxoo\</text>
+<text x="28" y="245.8">                    |||::jjjjjjjjjjjjjxxxxxxj)  :::jjjjjjxxxxxooo@ooxjjjjjjjxxoo@@oooo@pjjxoooooo}</text>
+<text x="28" y="255.4">                    [:qj:jjj!&#x27;:|jjjjxxxxxxxj! :::jjjjxxxxoooogooooooxxxxxxxxxxxo@@@@@@ouxxooooooo_</text>
+<text x="28" y="265.0">                    |j[jjxjj::::jxxxxxxxxx&#x27;: ::::jjjjjxxxooo@o@@@@@oooxxxxxxxxxxo@@@o@@@@@@@oooooo:</text>
+<text x="28" y="274.6">                     x&#x27;ujxj:jjjjxxxxxxxx!::::::jjjjjjxxxxxooo@o@@o@ooxxxjjjxxxxooo@@@@@@@@oo@oooo|</text>
+<text x="28" y="284.2">                    j: |xxjjjjjxxxjjj::_jj__jjjjjjjjjxxxxxxooooo@o@oxvjjjjjjxxxxooo@@@@@@@@oooooo|</text>
+<text x="28" y="293.8">                   ||  |pjjxxxjjjjjxxxxxxxxxjjjjxxxxxxxxxxxxooooooov::jjjxxxxxxxxoo@@@@@@@@@o@oo|</text>
+<text x="28" y="303.4">                    |:  /xxxxxjjjjxxxxxxxxxxxjxjjjxxxxxjjxxxxoooooj:::jjjjjjjjjxxxoo@@@@@@@@ooow|</text>
+<text x="28" y="313.0">                    ;:   /xxxxjjjjjxxxxxxxxxxxxjjjjjjjjjjjxxxxoojjjjj:::j:!!::jjjxxoo@@o@@@@oxo|</text>
+<text x="28" y="322.6">                   |c: :  !xxxxxu:jjxxxxxxxxxjjjjjjjjjjjjjxxxxjjjjjjjjj::::::::jjxxoomxo@@@@ooo|</text>
+<text x="28" y="332.2">                    x| :  !sj)!:z:_jxxxxxxxxxjjjjjjjjjjjjjxxjjjjjjjjjjjjjjjjjuxooo@gjxxxo@@p{xxx/</text>
+<text x="28" y="341.8">                    /s.:    S:!&#x27;jjxpxxxxxxxxxjjjjjjjjjjjxxjjjjjjjjjjjjjjjjjuooo@@@@@yjxxo@@| &#x27;^--^`</text>
+<text x="28" y="351.4">                      x/.:: ::jjjjjq@oooxxxxxxjjjjjjjjjxxxj::::::j:jjjjjjjxo@@@@@@@@oxxoo@\</text>
+<text x="28" y="361.0">                       [ji    |jjjj|@@@oxxxxxjjjjjjjjjjxxxxj::_::::: ::::::jv/ooo@@@oooo@\</text>
+<text x="28" y="370.6">                      \xj: :  |jjjjj/oooxxxjjjjjjjjjjjjxxxxxxjjjjj.:::jj;__jjjoooooooo@@\</text>
+<text x="28" y="380.2">                     \jcj:     jjj!jj1oxxxjjjjjjjjjjjjjjxxxxxxxjjjjjjj:jjjxooo@@@@@@o@@\</text>
+<text x="28" y="389.8">                   _\ou::::     !jjjjjjjjjjjjjjjjjjjjjjjjjjxxxxxxjjjjjjjxxxooooo@@@@@@\</text>
+<text x="28" y="399.4">                  \goxx:  :     ::jjjjjjjjjjjjjjjjjjjjjjjjjxxxxxxxxxxxxxoooooo@@@@@@@\\</text>
+<text x="28" y="409.0">                 \goxxx: :       ::jjjjjjjjjjjjjjjjjjjjjjjjjjjxxxooooooooo@@@@@@@@@@\\</text>
+<text x="28" y="418.6">               |gooxxxj ::        :jjjjjjjj:j:jjjjjjjjjjjjjjjjjxxoooooooo@@@@@@@@@@\</text>
+<text x="28" y="428.2">               |ooxxxj: ::        ::jjjjjjjjj:::::jjjjjjjjjjjjjjjxxoooooo@@@@@@@@@r</text>
+<text x="28" y="437.8">              |oooxjjj  :::        ::jjjjjjjjj:j::::::j:jjjjjjjjjjjxxooooo@o@@@@\s;_</text>
+<text x="28" y="447.4">              |ooxxjj:              :::j:jj:j:j:::::::::::::j::j::jjjxxoooooo@@\sjjxxu/.</text>
+<text x="28" y="457.0">             \oooxxj::               :j:j:jjjj:j:::::::::::::::::::::jjxxooooo\jjjj|xxoou/</text>
+<text x="28" y="466.6">           \\oooxxjj:!               ::::jjjjjjjjjjj:j:j::::::j:jjjjjjjxxxxxoy!jjjjjjxxooox/</text>
+<text x="28" y="476.2">          \ooooxxjj:::                :::::jjjjjjjjjjjjjxxxxxxv+^&#x27;   :jjcjxoy::jjjjj:jxxooooo/.</text>
+<text x="28" y="485.8">         jooooxxxj` :                    : :&#x27;&#x27;&#x27;!:!!jj==+^^-&#x27;       .:::jjxxo| ::jjjx::jxooooooo/</text>
+<text x="28" y="495.4">        \ooooojjj| :                                             _:`::jjjxxxj :&#x27;jjjx|::jxooooooo//</text>
+<text x="28" y="505.0">       |oooooxjx:  :                                           jj&#x27; :::j:jjxj| : jjjxcj::jxoooooooo/</text>
+<text x="28" y="514.6">      \oooooxjj: : :               : :                             :_j)jjxjj: :|jjjucjj:|xxooooooooox/.</text>
+<text x="28" y="524.2">    \\ooooooxjj    :               !::j:                          ::jj:jjxjj:: j:jjxjj:jjjxooooooooooo|</text>
+<text x="28" y="533.8">   \oooooooxcj:    :                :jjj|                        ::jjj:jjjj::.jjjxuyjjjjjjjxoooooooooo|</text>
+<text x="28" y="543.4"> \ooooooooxj:::    :                :jjjj                        ::j:: jj::::_jjxx\jjxjj:jjxxooooo@oo|</text>
+<text x="28" y="553.0">\oxxoxoooxjj:                        &#x27;:j:                       :::::j::j::_jxxxx}::jxxjjjjjjxxxxn$oo|</text>
+</g>
+<g font-size="16">
+<text x="554" y="122.0"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> monikagacsi@github </tspan><tspan fill="#3d444d">─────────────────────────────────────</tspan></text>
+<text x="554" y="142.0"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">.......................................</tspan><tspan fill="#c9d1d9"> 6 years</tspan></text>
+<text x="554" y="162.0"><tspan fill="#ffa657">. Location: </tspan><tspan fill="#484f58">....................................</tspan><tspan fill="#c9d1d9"> Göteborg</tspan></text>
+<text x="554" y="182.0"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">.</tspan><tspan fill="#c9d1d9"> TypeScript 42%, Python 31%, JavaScript 11%</tspan></text>
+<text x="554" y="222.0"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Contact </tspan><tspan fill="#3d444d">────────────────────────────────────────────────</tspan></text>
+<text x="554" y="242.0"><tspan fill="#ffa657">. Email: </tspan><tspan fill="#484f58">............................</tspan><tspan fill="#c9d1d9"> gacsi.mnk@gmail.com</tspan></text>
+<text x="554" y="262.0"><tspan fill="#ffa657">. GitHub: </tspan><tspan fill="#484f58">........................</tspan><tspan fill="#c9d1d9"> github.com/monikagacsi</tspan></text>
+<text x="554" y="302.0"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> GitHub Stats </tspan><tspan fill="#3d444d">───────────────────────────────────────────</tspan></text>
+<text x="554" y="322.0"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#79c0ff"> 14</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Stars: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 1</tspan></text>
+<text x="554" y="342.0"><tspan fill="#ffa657">. Forks: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 1</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 7</tspan></text>
+<text x="554" y="362.0"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">..........................................</tspan><tspan fill="#79c0ff"> 114</tspan></text>
+<text x="554" y="382.0"><tspan fill="#ffa657">. Top repo: </tspan><tspan fill="#484f58">............................</tspan><tspan fill="#c9d1d9"> reflexicon (1 ★)</tspan></text>
+<text x="554" y="422.0"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Last 12 Months </tspan><tspan fill="#3d444d">─────────────────────────────────────────</tspan></text>
+<text x="554" y="442.0"><tspan fill="#ffa657">. Contributions: </tspan><tspan fill="#484f58">......</tspan><tspan fill="#79c0ff"> 287</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Private: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 157</tspan></text>
+<text x="554" y="462.0"><tspan fill="#39d353">         ▄▂▂▂ ▆ ▄▃▄▄▃▅▅▅▅▄▄▅▅▅▅▃▆ ▂    ▃▃  ▅▆▄▄ ▂  ▅▅▄ ▂█</tspan></text>
+</g>
+</g>
 </svg>

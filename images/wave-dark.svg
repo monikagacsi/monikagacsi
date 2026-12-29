@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="56" viewBox="0 0 240 56" role="img" aria-label="A wave with a seagull flying over it">
+<style>
+.sea { animation: roll 5s linear infinite }
+.gull { animation: fly 14s linear -3s infinite }
+.wings-up, .wings-down { animation: flap .9s steps(1) infinite }
+.wings-down { animation-delay: -.45s }
+@keyframes roll { to { transform: translateX(-62.4px) } }
+@keyframes flap { 50% { opacity: 0 } }
+@keyframes fly {
+  0% { transform: translate(-40px, 6px) }
+  35% { transform: translate(70px, -3px) }
+  65% { transform: translate(150px, 5px) }
+  100% { transform: translate(270px, -4px) }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sea, .gull, .wings-up, .wings-down { animation: none }
+  .gull { transform: translate(100px, 0) }
+  .wings-down { opacity: 0 }
+}
+</style>
+<g font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">
+<g class="sea" fill="#4493f8" font-size="6.5">
+<text y="22.0" textLength="374.4">      ::              ::              ::              ::              ::              ::        </text>
+<text y="25.9" textLength="374.4">    ::xx:           ::xx:           ::xx:           ::xx:           ::xx:           ::xx:       </text>
+<text y="29.8" textLength="374.4">   :xxxxx:         :xxxxx:         :xxxxx:         :xxxxx:         :xxxxx:         :xxxxx:      </text>
+<text y="33.7" textLength="374.4">  :xxx  ::        :xxx  ::        :xxx  ::        :xxx  ::        :xxx  ::        :xxx  ::      </text>
+<text y="37.6" textLength="374.4"> :xxxx   :       :xxxx   :       :xxxx   :       :xxxx   :       :xxxx   :       :xxxx   :      </text>
+<text y="41.5" textLength="374.4">:xxxxxx        ::xxxxxx        ::xxxxxx        ::xxxxxx        ::xxxxxx        ::xxxxxx        :</text>
+<text y="45.4" textLength="374.4">xxxxxxxx::::::xxxxxxxxxx::::::xxxxxxxxxx::::::xxxxxxxxxx::::::xxxxxxxxxx::::::xxxxxxxxxx::::::xx</text>
+<text y="49.3" textLength="374.4">x@xxxxxxxxxxxxxxx@xxxxxxxxxxxxxxx@xxxxxxxxxxxxxxx@xxxxxxxxxxxxxxx@xxxxxxxxxxxxxxx@xxxxxxxxxxxxxx</text>
+<text y="53.2" textLength="374.4">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+</g>
+<g class="gull" fill="#f0f6fc" font-size="15" font-weight="700">
+<text class="wings-up" x="6" y="16">\v/</text>
+<text class="wings-down" x="6" y="16">-v-</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="146" viewBox="0 0 400 146" role="img" aria-label="Test Case Generator. Turns user stories into test cases you review. Python, pytest, Playwright">
+<rect x="0.5" y="0.5" width="399" height="145" rx="7" fill="#ffffff" stroke="#d1d9e0"/>
+<g font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace">
+<g fill="#24292f" font-size="4.1">
+<text x="14" y="32.0" textLength="108.6">                     oooooooooooooooooooooo      ..</text>
+<text x="14" y="36.2" textLength="121.4">         .....    oooooooooooooooooooooooooooo    .@@@...</text>
+<text x="14" y="40.4" textLength="127.8">    .........   oooooooooooooooooooooooooooooooo   @@@@@@@@.</text>
+<text x="14" y="44.6" textLength="132.1">  ..........    oooooooooooooooooooooooooooooooo   .@@@@@@@@@.</text>
+<text x="14" y="48.8" textLength="134.2">  ..........    oooooooooooooooooooooooooooooooo   .@@@@@@@@@@.</text>
+<text x="14" y="53.0" textLength="134.2"> ...........    oooooooooooooooooooooooooooooooo   .@@@@@@@@@@@</text>
+<text x="14" y="57.2" textLength="134.2"> ...........    ooooooooooooooooooooooooo.oooooo   .@@@@@@@@@@.</text>
+<text x="14" y="61.4" textLength="132.1">  ..........    oooooooooooooooooooooo@@@@@@.ooo   .@@@@@@@@@@</text>
+<text x="14" y="65.6" textLength="132.1">   .........    oooooooooooooooooooo.@@@@@@@@ooo   .@@@@@@@@@.</text>
+<text x="14" y="69.8" textLength="129.9">   .........    ooooooooooooooooooo@@@@@@@@@oooo   .@@@@@@@@.</text>
+<text x="14" y="74.0" textLength="127.8">    ........    oooooo.oooooooooo.@@@@@@@@.ooooo   .@@@@@@@@</text>
+<text x="14" y="78.2" textLength="127.8">     .......    ooo.@@@@@@oooooo@@@@@@@@@ooooooo   .@@@@@@@.</text>
+<text x="14" y="82.4" textLength="125.7">     .......    ooo@@@@@@@@@oo@@@@@@@@@ooooooooo   .@@@@@@.</text>
+<text x="14" y="86.6" textLength="123.5">      ......    oooo@@@@@@@@@@@@@@@@@.oooooooooo   .@@@@@@</text>
+<text x="14" y="90.8" textLength="121.4">       .....    oooooo@@@@@@@@@@@@@@oooooooooooo   .@@@@@</text>
+<text x="14" y="95.0" textLength="121.4">       .....    oooooooo@@@@@@@@@@.ooooooooooooo   .@@@@.</text>
+<text x="14" y="99.2" textLength="119.3">        ....    oooooooooo@@@@@@@ooooooooooooooo   .@@@@</text>
+<text x="14" y="103.4" textLength="117.1">         ...    oooooooooooo...ooooooooooooooooo   .@@@</text>
+<text x="14" y="107.6" textLength="117.1">          ..    oooooooooooooooooooooooooooooooo   .@@.</text>
+<text x="14" y="111.8" textLength="115.0">          ..    oooooooooooooooooooooooooooooooo   .@@</text>
+<text x="14" y="116.0" textLength="112.9">           .    oooooooooooooooooooooooooooooooo   .@</text>
+<text x="14" y="120.2" textLength="112.9">            .   oooooooooooooooooooooooooooooooo   @.</text>
+<text x="14" y="124.4" textLength="108.6">                  oooooooooooooooooooooooooooo    .</text>
+<text x="14" y="128.6" textLength="91.6">                     oooooooooooooooooooooo</text>
+</g>
+<text x="166" y="42" font-size="17" font-weight="700" fill="#1f2328">Test Case Generator</text>
+<text x="166" y="68" font-size="14" fill="#1f2328">Turns user stories into</text>
+<text x="166" y="87" font-size="14" fill="#1f2328">test cases you review</text>
+<text x="166" y="118" font-size="13" fill="#59636e">Python, pytest, Playwright</text>
+</g>
+</svg>

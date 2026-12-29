@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "test-case-generator",
+    "name": "Test Case Generator",
+    "section": "qa",
+    "description": "Turns user stories into test cases you review",
+    "tools": "Python, pytest, Playwright",
+    "link": "https://monikagacsi.github.io/test-case-generator/"
+  },
+  {
+    "slug": "bridge-days",
+    "name": "Bridge Days",
+    "section": "dev",
+    "description": "Shows which days off give longer breaks",
+    "tools": "TypeScript, Playwright",
+    "link": "https://monikagacsi.github.io/bridge-days/"
+  },
+  {
+    "slug": "lagomly",
+    "name": "Lagomly",
+    "section": "dev",
+    "description": "Turns Swedish audio and text into Anki cards",
+    "tools": "Python, pytest",
+    "link": "https://github.com/monikagacsi/lagomly"
+  },
+  {
+    "slug": "stretch-goal",
+    "name": "Stretch Goal",
+    "section": "dev",
+    "description": "Plans a fitness goal and tracks it in Obsidian",
+    "tools": "TypeScript, Vitest",
+    "link": "https://github.com/monikagacsi/stretch-goal"
+  },
+  {
+    "slug": "swedish-required",
+    "name": "Swedish Required?",
+    "section": "dev",
+    "description": "Shows which job ads really need Swedish",
+    "tools": "TypeScript, Playwright",
+    "link": "https://monikagacsi.github.io/swedish-required/"
+  }
+]
